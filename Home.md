@@ -12,6 +12,6 @@ Current in Development, both this and the project.
 
 
 ***
-
+## Resources - Delete before submission
 
 [Markdown language](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
