@@ -15,8 +15,10 @@
 * Car Type 1
 * Car Type 2
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+## Pricing
+
+| CAR         | Seats  | Price |
+| ----------- |:------:| -----:|
+| Type 1      | 2      | $1600 |
+| Type 3      | 5      |   $12 |
+| Type 5      | 8      |    $1 |
