@@ -1,9 +1,8 @@
 # Welcome to the Unter wiki!
 
-This is a ~~cheap knockoff~~ student-made version of a Car Share Scheme.
+This is a student-made version of a Car Sharing Scheme, based in Melbourne with an amazing fleet of cars for your selection.
 
-Current in Development, both this and the project.
-
+Designed to be an easy-to-use interface, the UNTER website and app offers login support, GPS locationing of all available vehicles and a booking system to allow registered users to reserve a car of their choice.
 
 [Website](https://github.com/brandont1993/Unter/wiki/Website) 
 
@@ -16,11 +15,3 @@ Current in Development, both this and the project.
 [FAQs](https://github.com/brandont1993/Unter/wiki/FAQ)       
 
 [Billing](https://github.com/brandont1993/Unter/wiki/Billing)        
-
-
-
-
-***
-## Resources - Delete before submission
-
-[Markdown language](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
