@@ -10,8 +10,4 @@ Designed to be an easy-to-use interface, the UNTER website and app offers login 
 
 [Cars](https://github.com/brandont1993/Unter/wiki/Cars)      
 
-[Location](https://github.com/brandont1993/Unter/wiki/Parking-Locations) 
-
-[FAQs](https://github.com/brandont1993/Unter/wiki/FAQ)       
-
-[Billing](https://github.com/brandont1993/Unter/wiki/Billing)        
+[Location](https://github.com/brandont1993/Unter/wiki/Parking-Locations)       
