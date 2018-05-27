@@ -5,6 +5,5 @@ Supported on all iPhone models, it has most of the functionalities available on 
 * User Registration
 * Car locationing via GPS
 * The ability to view and edit your user profile
-as well as
-* To view past and current bookings
+* Viewing past and current bookings
 
