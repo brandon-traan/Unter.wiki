@@ -4,6 +4,8 @@ This is a student-made version of a Car Sharing Scheme, based in Melbourne with 
 
 Designed to be an easy-to-use interface, the UNTER website and app offers login support, GPS locationing of all available vehicles and a booking system to allow registered users to reserve a car of their choice.
 
+[Get Started Guide](https://github.com/brandont1993/Unter/wiki/_new#lets-get-started)
+
 [Website](https://github.com/brandont1993/Unter/wiki/Website) 
 
 [Unter App](https://github.com/brandont1993/Unter/wiki/Mobile-Unter-App) 
